@@ -1,0 +1,4 @@
+interface:
+  display_name: "AutoVoila Research"
+  short_description: "Run AI/ML research sprints to papers."
+  default_prompt: "Use $autovoila-research to start a time-boxed AI/ML research sprint."
